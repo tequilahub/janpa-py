@@ -11,9 +11,13 @@ A fast, pure-Python port of [JANPA](https://janpa.sourceforge.net/) for Natural 
 
 ## Installation
 
-Clone the repository and install it into your Python environment:
+Install it from PyPI (the import name is `janpa`):
 
-    git clone https://github.com/davibinco/janpa-py.git
+    pip install janpa-py
+
+or from source:
+
+    git clone https://github.com/tequilahub/janpa-py.git
     cd janpa-py
     pip install .
 

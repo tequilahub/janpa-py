@@ -3,11 +3,9 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "janpa"
+name = "janpa-py"
 version = "0.1.0"
 description = "Python rewrite of JANPA: Natural Population Analysis and electronic structure tools"
-# Pointing to the parent directory's README. 
-# (Alternatively, you can move README.md into janpa-py/ and change this to "README.md")
 readme = "README.md" 
 requires-python = ">=3.10"
 license = {text = "MIT"}
@@ -19,6 +17,9 @@ dependencies = [
     "scipy>=1.10",
     "rustworkx>=0.13",
 ]
+
+[project.urls]
+Homepage = "https://github.com/tequilahub/janpa-py"
 
 [project.optional-dependencies]
 dev = [
